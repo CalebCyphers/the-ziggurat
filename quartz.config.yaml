@@ -1,0 +1,10 @@
+# The Ziggurat — Quartz configuration
+# Extends Quartz's defaults; only our changes are listed here.
+# Docs: https://quartz.jzhao.xyz/configuration
+extends: default
+
+configuration:
+  pageTitle: The Ziggurat
+  baseUrl: theziggurat.org
+  locale: en-US
+  analytics: null

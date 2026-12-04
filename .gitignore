@@ -1,0 +1,12 @@
+# Obsidian — keep the plugin, ignore machine-specific state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Quartz build cache
+.quartz-cache/
+
+# OS cruft
+.DS_Store
+Thumbs.db
