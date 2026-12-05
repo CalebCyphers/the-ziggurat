@@ -28,6 +28,9 @@ Housekeeping for the garden lives in the [[clean-up-guide|Clean-Up Guide]].
 
 - **Ancestries** — [[Thrynn]] and [[Trogg]].
 - **Clans** — the Beastfolk clans. See the `beastfolk` tag.
+- **Cultures** — the six peoples of Arden Eld. See the `culture` tag.
 - **Languages** — [[languages|the tongues of Arden Eld]].
+- **Regions** — where the clans live. See the `region` tag.
+- **Lore** — [[The Doom|The Doom]].
 
 > "A digital garden is less so a well-kempt plot for farming and more a mess of entangled growth." — jackyzha0, *Networked Thought*
