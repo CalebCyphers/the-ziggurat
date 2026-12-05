@@ -27,6 +27,6 @@ Housekeeping for the garden lives in the [[clean-up-guide|Clean-Up Guide]].
 ## Growing now
 
 - **Clans** — the Beastfolk clans. See the `beastfolk` tag.
-- **Languages** — the tongues of Arden Eld. See the `language` tag.
+- **Languages** — [[languages|the tongues of Arden Eld]].
 
 > "A digital garden is less so a well-kempt plot for farming and more a mess of entangled growth." — jackyzha0, *Networked Thought*

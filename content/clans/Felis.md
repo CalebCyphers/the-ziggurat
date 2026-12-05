@@ -3,13 +3,12 @@ title: Felis
 tags:
   - beastfolk
   - clan
-status: sapling
 ---
 
 # Felis
 
 Cat folk, big and small. Independent, graceful, and never quite where you left them.
 
-**Family tongue:** [[Roughspeak]]
+**Family tongue:** [[languages#Roughspeak|Roughspeak]]
 **Skill:** Sneak
 **Suggested culture:** Churner or Islander
