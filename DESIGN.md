@@ -50,7 +50,7 @@ Shared DNA with Rhune is welcome (same broad multiverse of games), but this is *
 | 3 | Domain | **`the-ziggurat.xyz`** (already registered) |
 | 4 | Renderer | **Quartz** (Obsidian vault to static wiki) |
 | 5 | Name | **`the-ziggurat`** for repo, domain, everything |
-| 6 | Vault folder | **`content/`** (Quartz convention). Obsidian Git `basePath` points at the repo root |
+| 6 | Vault folder | **Repo root = the Obsidian vault.** Notes live in `content/` (Quartz convention) |
 | 7 | Her editing | **Obsidian Git plugin**, syncs the vault to the repo from phone + desktops |
 | 8 | Audience | **Her** (and me). A gardening tool first |
 | 9 | Vibe | Loose, low-friction. Tags and links over rigid folders |
@@ -64,7 +64,7 @@ Shared DNA with Rhune is welcome (same broad multiverse of games), but this is *
 ## Architecture
 
 ```
-Obsidian vault (the content/ folder of the repo)
+Obsidian vault (= repo root; notes live in content/)
         │  push / pull
         ▼
 GitHub repo (public)  ──►  Quartz build  ──►  GitHub Pages  ──►  the-ziggurat.xyz
@@ -77,7 +77,7 @@ Same shape as the Rhune rules site, one layer simpler: the vault **is** the repo
 
 - **Quartz** renders the notes into static HTML with wikilinks, backlinks, a graph view, tag pages, local search, and a table of contents. Config lives in `quartz.config.yaml`.
 - **Build + deploy:** the Quartz GitHub Action builds from a notes-only repo and publishes to Pages on every push. No Quartz clone, no extra CI to write.
-- **Vault in `content/`:** Quartz's native convention. Her Obsidian sidebar shows only notes, no config clutter at the repo root. The one cost: because the vault is a subfolder, Obsidian Git needs its `basePath` set to the repo root on each device.
+- **Vault is the repo root; notes live in `content/`:** the vault folder itself is the repo, which is what Obsidian Git needs (it manages a repo at or inside the vault root, never one above it). She writes inside `content/`; Quartz reads `content/` by default. The config files at the root stay out of the way.
 
 ### Why Quartz over reusing `build.js`
 
@@ -95,9 +95,11 @@ Both editors speak git. The trick is making her side feel like Obsidian and mine
 
 **Her side, Obsidian Git plugin**
 
-- Install `obsidian-git` in the vault, point it at the repo.
+- Open the **repo root** as the vault, then install `obsidian-git` in it.
 - Auto-commit-and-sync on an interval (desktop), and auto-pull on app open (mobile).
 - **Commit the plugin files** (`.obsidian/plugins/obsidian-git/`) so the plugin travels to every device automatically. Ignore the workspace-layout files.
+- Keep it a **separate vault**: do not nest it inside another vault, and do not also sync it with Obsidian Sync/iCloud (double-syncing causes conflicts).
+- Auth: **HTTPS + a fine-grained Personal Access Token** (Contents: read and write) works on every device, including mobile. SSH is a desktop-only alternative.
 
 **My side, workspace clone**
 

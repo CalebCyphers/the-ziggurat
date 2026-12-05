@@ -18,7 +18,7 @@ quartz.config.yaml  site settings
 
 ## Editing
 
-- **In Obsidian:** open `content/` as a vault. The **Obsidian Git** plugin syncs it to this repo (commit + pull + push). Vault folder is `content/`, so point the plugin's *base path* at the repo root.
+- **In Obsidian:** open the **repository root** as your vault (not `content/`). The **Obsidian Git** plugin syncs the vault to this repo (commit + pull + push). Write your notes inside `content/`; Quartz reads that folder. The plugin manages a repo at or inside the vault root, never one above it, so the vault is the repo itself.
 - **From the shell:** `git pull`, edit, commit, push. Small commits.
 
 Markdown is the source of truth. The site is a build artifact and is never edited directly.
