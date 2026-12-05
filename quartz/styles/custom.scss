@@ -30,11 +30,25 @@
   font-display: swap;
 }
 
-// Headings and the site title use the script; everything else keeps the default.
-// Unlayered rules win over Quartz's @layer quartz-base, so these overrides hold.
+// Set the font variables as well, for anything that reads them.
 :root {
   --headerFont: "Dungeon Script", var(--bodyFont);
   --titleFont: "Dungeon Script", var(--bodyFont);
+}
+
+// Quartz's fonts plugin emits a later stylesheet that hardcodes the heading
+// font-family to the configured Google font. !important is deliberate here:
+// it is the only way to beat that later, non-layered rule from our stylesheet.
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+thead,
+.page-title,
+.page-title a {
+  font-family: "Dungeon Script", var(--bodyFont) !important;
 }
 
 // A touch of breathing room and weight, since the script sets smaller than a sans.
