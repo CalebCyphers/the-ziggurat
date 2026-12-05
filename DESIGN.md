@@ -2,7 +2,7 @@
 
 *Drafted 2026-12-04 (Kaia + Kane). Status: 🟡 scope agreed, details open.*
 
-> **One line:** a personal digital garden (Obsidian) that publishes itself as a clickable wiki at `theziggurat.org`, tended by both of us from our own machines.
+> **One line:** a personal digital garden (Obsidian) that publishes itself as a clickable wiki at `the-ziggurat.xyz`, tended by both of us from our own machines.
 
 ---
 
@@ -47,9 +47,9 @@ Shared DNA with Rhune is welcome (same broad multiverse of games), but this is *
 |---|----------|----------|
 | 1 | Host | **GitHub Pages**, simplest, matches Rhune, free |
 | 2 | Visibility | **Public repo, indexed, open.** No gate. Nothing sensitive will live here |
-| 3 | Domain | **`theziggurat.org`** (already registered) |
+| 3 | Domain | **`the-ziggurat.xyz`** (already registered) |
 | 4 | Renderer | **Quartz** (Obsidian vault to static wiki) |
-| 5 | Name | **`theziggurat`** for repo, domain, everything |
+| 5 | Name | **`the-ziggurat`** for repo, domain, everything |
 | 6 | Vault folder | **`content/`** (Quartz convention). Obsidian Git `basePath` points at the repo root |
 | 7 | Her editing | **Obsidian Git plugin**, syncs the vault to the repo from phone + desktops |
 | 8 | Audience | **Her** (and me). A gardening tool first |
@@ -67,7 +67,7 @@ Shared DNA with Rhune is welcome (same broad multiverse of games), but this is *
 Obsidian vault (the content/ folder of the repo)
         │  push / pull
         ▼
-GitHub repo (public)  ──►  Quartz build  ──►  GitHub Pages  ──►  theziggurat.org
+GitHub repo (public)  ──►  Quartz build  ──►  GitHub Pages  ──►  the-ziggurat.xyz
         ▲
         │  git pull / push
    Kane's workspace clone
@@ -143,13 +143,13 @@ Tables are just markdown, and that is all they need to be. No roller, no fancy d
 
 Reusing the `rhune.xyz` playbook, which we know works:
 
-1. **Repo** create the public `theziggurat` repo; notes live in `content/`.
-2. **Quartz** add `quartz.config.yaml` with `baseUrl: theziggurat.org`, plus the deploy workflow.
+1. **Repo** create the public `the-ziggurat` repo; notes live in `content/`.
+2. **Quartz** add `quartz.config.yaml` with `baseUrl: the-ziggurat.xyz`, plus the deploy workflow.
 3. **Pages** repo → Settings → Pages → Source → **GitHub Actions**. On a public repo this should self-enable.
-4. **Custom domain** Settings → Pages → Custom domain → `theziggurat.org`. This is what actually binds the domain; GitHub ignores a `CNAME` file for Actions deploys.
+4. **Custom domain** Settings → Pages → Custom domain → `the-ziggurat.xyz`. This is what actually binds the domain; GitHub ignores a `CNAME` file for Actions deploys.
 5. **DNS at registrar** four **A records** to `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`. Optionally a `www` CNAME to `<user>.github.io`.
 6. **Enforce HTTPS** once the cert issues, tick the box.
-7. **Verify** `https://theziggurat.org/` returns 200 with the right title; spot-check mobile.
+7. **Verify** `https://the-ziggurat.xyz/` returns 200 with the right title; spot-check mobile.
 
 Registry note from last time: a fresh domain can sit NXDOMAIN for an hour or two while the TLD publishes the delegation. Not a bug. RDAP plus the authoritative NS separate "your config is wrong" from "the registry is slow."
 
@@ -164,7 +164,7 @@ None blocking. Default theme, `content/` vault, lean folders all locked. Scaffol
 ## Build phases
 
 1. **Scaffold** create repo, Quartz config + workflow, push, get Pages building (even at the `github.io` URL).
-2. **Domain** wire `theziggurat.org`, HTTPS, verify.
+2. **Domain** wire `the-ziggurat.xyz`, HTTPS, verify.
 3. **Editing loop** set up Obsidian Git on her devices, confirm a note round-trips: she writes, the site updates; I write, she pulls.
 4. **Plant** drop in the first real notes and a couple of tables.
 5. **Extras** theme, any custom components.

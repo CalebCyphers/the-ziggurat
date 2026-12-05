@@ -1,6 +1,6 @@
 # The Ziggurat
 
-A personal digital garden, published as a wiki at **theziggurat.org**.
+A personal digital garden, published as a wiki at **the-ziggurat.xyz**.
 
 Notes live in [`content/`](content/), written in [Obsidian](https://obsidian.md) and rendered by [Quartz](https://quartz.jzhao.xyz/). Push to `main` and the site rebuilds itself.
 

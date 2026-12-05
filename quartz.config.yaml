@@ -5,6 +5,6 @@ extends: default
 
 configuration:
   pageTitle: The Ziggurat
-  baseUrl: theziggurat.org
+  baseUrl: the-ziggurat.xyz
   locale: en-US
   analytics: null
