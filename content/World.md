@@ -13,7 +13,7 @@ tags:
 ## The peoples
 
 - **[[Thrynn]]** and **[[Trogg]]** — the elder Kin, close to Aether and to the old powers.
-- **The Beastfolk** — [[Garou]], [[Vulpi]], [[Felis]], and fifteen more clans. See the `beastfolk` tag.
+- **The Beastfolk** — [[Beastfolk|the eighteen animal-kin clans]]. See the `beastfolk` tag.
 - **Cultures** — [[Yeokin]], [[Islander]], [[Leggio]], [[Churner]], [[Chronicler]], [[Guilder]].
 - **[[languages|Languages]]** — the tongues they speak.
 

@@ -33,35 +33,35 @@ The archive script of the Chroniclers. Formal and precise, written far more ofte
 
 Dialect of the hunter clans: wolf, fox, cat, raccoon, and bear. Low and blunt. 
 
-**Clans:** [[Garou]], [[Vulpi]], [[Felis]], [[Procia]], [[Ursus]]
+**Clans:** [[Beastfolk#Garou|Garou]], [[Beastfolk#Vulpi|Vulpi]], [[Beastfolk#Felis|Felis]], [[Beastfolk#Procia|Procia]], [[Beastfolk#Ursus|Ursus]]
 
 ## Herdsong
 *Cultural, family tongue*
 
 The shared tongue of the herd clans: cattle, deer, sheep, and horse. Slow and level.
 
-**Clans:** [[Tauru]], [[Cervu]], [[Ovi]], [[Asinu]]
+**Clans:** [[Beastfolk#Tauru|Tauru]], [[Beastfolk#Cervu|Cervu]], [[Beastfolk#Ovi|Ovi]], [[Beastfolk#Asinu|Asinu]]
 
 ## Chittertalk
 *Cultural, family tongue*
 
 The shared language of the burrowing clans: rabbit, mouse, rat, squirrel, and mole. Bright and quick.
 
-**Clans:** [[Lopen]], [[Musi]], [[Scitt]], [[Talpa]]
+**Clans:** [[Beastfolk#Lopen|Lopen]], [[Beastfolk#Musi|Musi]], [[Beastfolk#Scitt|Scitt]], [[Beastfolk#Talpa|Talpa]]
 
 ## Riverrun
 *Cultural, family tongue*
 
 The shared tongue of the water clans: ferret, otter, frog, newt, and fish. Rolling, lilting. 
 
-**Clans:** [[Laeto]], [[Vodya]], [[Pelagia]]
+**Clans:** [[Beastfolk#Laeto|Laeto]], [[Beastfolk#Vodya|Vodya]], [[Beastfolk#Pelagia|Pelagia]]
 
 ## Eldersong
 *Cultural, family tongue*
 
 The shared tongue of the wing and scale clans: parrot, songbird, lizard, and serpent.
 
-**Clans:** [[Lorito]], [[Kuroki]]
+**Clans:** [[Beastfolk#Lorito|Lorito]], [[Beastfolk#Kuroki|Kuroki]]
 
 ## Old Arken
 *Dead*
