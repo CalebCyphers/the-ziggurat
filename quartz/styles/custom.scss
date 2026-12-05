@@ -30,8 +30,40 @@
   font-display: swap;
 }
 
-// Set the font variables as well, for anything that reads them.
+// ---------------------------------------------------------------------------
+// Fluid scale (a la utopia.fyi).
+//
+// Two scales, each interpolating between a small viewport (320px) and a large
+// one (1200px), then clamped so they never go below or above their endpoints:
+//
+//   type   base 16px -> 19px, ratio 1.2 -> 1.25   (--step-*)
+//   space  base 16px -> 20px, ratio 1.5           (--space-*)
+//
+// Nothing here relies on breakpoints for its size; it just breathes with the
+// viewport. That is the whole point: no arbitrary jump points, no zoomed-in
+// phone layout that suddenly looks like a desktop one.
+// ---------------------------------------------------------------------------
+
 :root {
+  // Type steps: --step--1 (small) .. --step-4 (largest)
+  --step--1: clamp(0.8333rem, 0.7909rem + 0.2121vw, 0.95rem);
+  --step-0: clamp(1rem, 0.9318rem + 0.3409vw, 1.1875rem);
+  --step-1: clamp(1.2rem, 1.0966rem + 0.517vw, 1.4844rem);
+  --step-2: clamp(1.44rem, 1.289rem + 0.7554vw, 1.8555rem);
+  --step-3: clamp(1.728rem, 1.5133rem + 1.0745vw, 2.3194rem);
+  --step-4: clamp(2.0736rem, 1.7732rem + 1.5016vw, 2.8993rem);
+
+  // Space steps: --space--1 (small) .. --space-4 (largest)
+  --space--1: clamp(0.6667rem, 0.6061rem + 0.303vw, 0.8333rem);
+  --space-0: clamp(1rem, 0.9091rem + 0.4545vw, 1.25rem);
+  --space-1: clamp(1.5rem, 1.3636rem + 0.6818vw, 1.875rem);
+  --space-2: clamp(2.25rem, 2.0455rem + 1.0227vw, 2.8125rem);
+  --space-3: clamp(3.375rem, 3.0682rem + 1.5341vw, 4.2188rem);
+
+  // Horizontal breathing room, fluid rather than a flat 1rem/2rem.
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2rem);
+
+  // Set the font variables as well, for anything that reads them.
   --headerFont: "Dungeon Script", var(--bodyFont);
   --titleFont: "Dungeon Script", var(--bodyFont);
 }
@@ -51,17 +83,107 @@ thead,
   font-family: "Dungeon Script", var(--bodyFont) !important;
 }
 
-// A touch of breathing room and weight, since the script sets smaller than a sans.
+// ---------------------------------------------------------------------------
+// Fluid typography
+// ---------------------------------------------------------------------------
+
+body {
+  font-size: var(--step-0);
+  line-height: 1.6;
+}
+
+// Headings: fluid size, balanced wrapping (nicer line breaks on narrow screens),
+// a touch of tracking and tighter leading since the script sets small.
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  letter-spacing: 0.01em;
   line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
 }
 
 h1 {
-  font-size: 2rem;
+  font-size: var(--step-3);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-0);
+}
+
+h2 {
+  font-size: var(--step-2);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-0);
+}
+
+h3 {
+  font-size: var(--step-1);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-0);
+}
+
+h4,
+h5,
+h6 {
+  font-size: var(--step-0);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-0);
+}
+
+h5,
+h6 {
+  font-size: var(--step--1);
+}
+
+// The note title is an h1 inside the article, and Quartz pins it at a flat 2rem.
+// Match our fluid h1 instead.
+.page article > h1 {
+  font-size: var(--step-3);
+}
+
+// Site title in the header/sidebar.
+.page-title {
+  font-size: var(--step-2);
+}
+
+// ---------------------------------------------------------------------------
+// Fluid spacing
+// ---------------------------------------------------------------------------
+
+// Paragraph and list rhythm scales with the type, instead of a fixed gap that
+// reads loose on a phone and cramped on a wide screen.
+article > p,
+article > ul,
+article > ol {
+  margin-top: var(--space-0);
+  margin-bottom: var(--space-0);
+}
+
+blockquote,
+.transclude {
+  margin: var(--space-0) 0;
+}
+
+// ---------------------------------------------------------------------------
+// Mobile gutters
+// ---------------------------------------------------------------------------
+
+// Quartz pads the grid at a flat 1rem below desktop width and 2rem on the
+// sidebar's inner padding. A fluid gutter keeps text off the edges on a phone
+// without wasting width on a narrow tablet.
+#quartz-body {
+  @media all and not ($desktop) {
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+}
+
+// The sidebar carries a 6rem top padding for the sticky desktop layout; on a
+// phone it collapses to a row and that padding just pushes content down.
+.sidebar {
+  @media all and ($mobile) {
+    padding-top: var(--space-1);
+    padding-bottom: var(--space--1);
+  }
 }
