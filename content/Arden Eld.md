@@ -10,7 +10,7 @@ The world. No nations, no empires worth the name, just the Green and the ruins t
 
 ## Regions
 
-- **[[World's End]]** — the Great Wood.
+- **[[Worlds End|World's End]]** — the Great Wood.
 - **[[Dreadwind Coast]]** — the Great Bay.
 - **[[Forgotten Sands]]** — the Buried City.
 - **[[The Everfrost]]** — the Deep Caverns.
