@@ -26,6 +26,7 @@ Housekeeping for the garden lives in the [[clean-up-guide|Clean-Up Guide]].
 
 ## Growing now
 
+- **Ancestries** — [[Thrynn]] and [[Trogg]].
 - **Clans** — the Beastfolk clans. See the `beastfolk` tag.
 - **Languages** — [[languages|the tongues of Arden Eld]].
 
