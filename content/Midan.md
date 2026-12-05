@@ -14,4 +14,32 @@ Those with the fortitude to achieve the Apotheosis are terrifying metalwrights. 
 
 ---
 
-**1** stat blocks · **4** malice features
+## Stat Blocks (1)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Midan | 5 | Solo | 84 | 1M | 10 | 420 | 5 | 8 | 2/4/0/0/0 |
+
+## Malice Features (4)
+
+### Assayer's Glare (Echelon 1)
+
+
+### Solo Action (Cost 5, Echelon 1)
+
+The Midan takes an additional main action on their turn. They can use this feature even if they are dazed.
+
+
+### All That Glitters (Echelon 1)
+
+
+### Shatter Statues (Cost 7, Echelon 1)
+
+The Midan causes three golden statues within 10 squares of them to each shatter in a 2-cube explosion. Each enemy in one of those areas makes a **Might test**. An enemy restrained or slowed by the Midan’s Transmute ability has a double bane on the test.
+
+
+**Might test** (bonus +0)
+
+- Tier 1: 12 damage; vertical push 3; bleeding (save ends)
+- Tier 2: 10 damage; vertical push 3
+- Tier 3: 6 damage
