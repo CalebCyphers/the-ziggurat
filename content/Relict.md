@@ -2,9 +2,12 @@
 title: Relict
 tags:
   - foe
+  - relict
 ---
 
 # Relict
+
+The spectral dead of the Arken Empire, bound in the etheric network that runs through the ruins. The most common danger adventurers meet below.
 
 The Relict are the most common danger that adventurers face in the ruins of Arden Eld. They are the spectral remnants of the Arken Empire, souls bound in a semi-automated etheric network that runs through the ruins, entrapped there by an ancient sorcerer as a last-ditch effort to save a dying people. The process was technically successful, but most Relict have been left mindless husks — tormented souls harnessed and stored in lightning-aether-powered, sarcophagus-like nodes nestled throughout the ruins.
 
@@ -12,11 +15,11 @@ In its dying days, the Arken Empire became obsessed with escaping its own destru
 
 There are some Relict, remnants of the Black Sun cult, that have retained more sense of themselves and work at dark purpose to resurrect the old empire and bring back the Arkenlords. These masters of the dead are barely sane from their long stint with undeath, and think only of returning the surface world to its former glory.
 
-*Related: [[The Doom]], [[languages#Old-Arken|Old Arken]], [[Arkenlich]], [[Dread Lords]]*
+*Related: [[The Doom]], [[languages#Old-Arken|Old Arken]], [[Imperial#Arkenlich|Arkenlich]], [[Imperial#Dread Lords|Dread Lords]]*
 
 ---
 
-## Stat Blocks (34)
+### Stat Blocks (34)
 
 | Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
 |---|---|---|---|---|---|---|---|---|---|
@@ -55,19 +58,19 @@ There are some Relict, remnants of the Black Sun cult, that have retained more s
 | Bonecage | 10 | Horde Controller | 12 | 3 | 6 (Climb) | 55 | 5 | 4 | 5/-2/-2/3/-1 |
 | Lithgekh | 10 | Horde Hexer | 12 | 1M | 6 (Fly, Hover) | 55 | 1 | 5 | 0/1/5/3/-1 |
 
-## Malice Features (7)
+### Malice Features (7)
 
-### Husk Tide (Cost 2, Echelon 1)
+#### Husk Tide (Cost 2, Echelon 1)
 
 At the end of this round, each hero not already adjacent to one or more relict is beset by two **shuffling husks** who burst up from the ground to appear in adjacent unoccupied spaces. Each husk is winded. This feature can’t be used two rounds in a row.
 
 
-### Spectral Fling (Cost 3, Echelon 1)
+#### Spectral Fling (Cost 3, Echelon 1)
 
 Up to three unattended objects on the encounter map rise to float 1 square off the ground. Each object is then pulled 5 squares toward the nearest enemy within 3 squares of the object.
 
 
-### The Grasping, The Hungry (Cost 5, Echelon 1)
+#### The Grasping, The Hungry (Cost 5, Echelon 1)
 
 Ravenous and rotting relict arms burst forth from 9 connected squares of a vertical or horizontal surface. Any creature who ends their turn adjacent to an affected square makes an **Agility test**.
 
@@ -81,22 +84,22 @@ Ravenous and rotting relict arms burst forth from 9 connected squares of a verti
 While restrained this way, a creature takes 1d6 damage at the start of each of their turns.
 
 
-### Legion’s March (Cost 7, Echelon 1)
+#### Legion’s March (Cost 7, Echelon 1)
 
 Up to four relict in the encounter move up to their speed and can make a free strike. The number of relict affected increases by 1 for each additional Malice spent on this feature. If a relict is reduced to 0 Stamina during this march, they don’t die until the march is resolved.
 
 
-### Strigoi Hunger (Cost 5, Echelon 2)
+#### Strigoi Hunger (Cost 5, Echelon 2)
 
 One relict acting this turn uses a signature ability against a creature who is bleeding. As a free triggered action, each relict within 5 squares of the first relict moves up to their speed and can make a free strike against the same target.
 
 
-### Soul Rupture (Cost 5, Echelon 3)
+#### Soul Rupture (Cost 5, Echelon 3)
 
 Until the end of the round, whenever a relict is reduced to 0 Stamina, they deal 8 corruption damage to each enemy within 3 squares of them.
 
 
-### Vitality Tithe (Cost 7, Echelon 4)
+#### Vitality Tithe (Cost 7, Echelon 4)
 
 The relict attempts to rend the vitality of their foes. Each enemy within 5 squares of the relict makes a **Might test**.
 

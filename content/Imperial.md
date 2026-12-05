@@ -2,19 +2,24 @@
 title: Imperial
 tags:
   - foe
+  - imperial
 ---
 
 # Imperial
+
+The great cities of Arden Eld and everything they send to war: conscripted soldiers, piloted war-constructs, and the deathless elite of the old empire. Where the cities' ambition grows, the Imperials follow.
+
+## Imperial
 
 The great cities of Arden Eld are growing, stretching at their limits. Some have crowned kings, dictators, or patricians. Others set their ambitions higher — to create a nation, or recreate the old empire, a terrible endeavor indeed. The leaders of the Imperials are single-minded people in love with regalia, the war-banner, the factory, and the clang of steel. They worship the musket. Their soldiers on the ground are less enthusiastic, but given the chance, they will trample the Green into mud and ashes nonetheless.
 
 Imperials make heavy use of salvaged and repurposed arkentech, which drives the engine-cores of their massive war machines and automatons. The black-powder weapons they employ are low quality but effective in mass.
 
-*Related: [[Guilder]], [[Crimson Weapon]]*
+*Related: [[Guilder]], [[Imperial#Crimson Weapon|Crimson Weapon]]*
 
 ---
 
-## Stat Blocks (45)
+### Stat Blocks (45)
 
 | Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
 |---|---|---|---|---|---|---|---|---|---|
@@ -64,25 +69,184 @@ Imperials make heavy use of salvaged and repurposed arkentech, which drives the 
 | Imperial Standard | 10 | Elite Hexer | 48 | 1M | 10 (Fly, Hover) | 220 | 1 | 10 | 1/3/3/4/5 |
 | Centurion Alkestis | 10 | Leader | 48 | 1M | 5 | 260 | 2 | 10 | 4/4/5/5/5 |
 
-## Malice Features (6)
+### Malice Features (6)
 
-### Reinforcements (Cost 3, Echelon 1)
+#### Reinforcements (Cost 3, Echelon 1)
 
 One imperial acting this turn tears apart a nearby corpse of a humanoid and incorporates its body parts into their own. The imperial regains Stamina equal to 5 times their level.
 
 
-### Fire for Effect (Echelon 1)
+#### Fire for Effect (Echelon 1)
 
 
-### Forced March (Cost 7, Echelon 1)
+#### Forced March (Cost 7, Echelon 1)
 
 Each imperial minion in the encounter shifts up to their speed and can make a free strike. A minion who does so is then reduced to 0 Stamina.
 
 
-### Loyalty Unto Death (Echelon 2)
+#### Loyalty Unto Death (Echelon 2)
 
 
-### Black-Powder Cloud (Echelon 3)
+#### Black-Powder Cloud (Echelon 3)
 
 
-### Sound the Charge (Echelon 4)
+#### Sound the Charge (Echelon 4)
+
+## Crimson Weapon
+
+The pinnacle of imperial engineering, Weapons are achievements of reverse-engineering arkentech — towering clockwork and steam titans of the battlefield, and often the equivalent of using a steam-powered sledgehammer to crack a walnut.
+
+Crimson Weapons are heavily armored and piloted automata, often bipedal, built specifically by Imperials to fight individuals of exceptional skill, ability, divine providence, or talent that could otherwise cause the legions problems — in other words, "heroes."
+
+*Related: [[Imperial]]*
+
+---
+
+### Stat Blocks (5)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Shield Automaton | 9 | Elite Defender | 44 | 2 | 5 | 240 | 5 | 9 | 4/0/-2/1/-4 |
+| Combat Automaton | 9 | Elite Support | 44 | 1L | 5 | 220 | 3 | 9 | 4/1/-2/1/-3 |
+| Azurian Weapon | 9 | Elite Brute | 44 | 3 | 5 | 240 | 8 | 10 | 4/-2/-4/-1/-5 |
+| Veridian Weapon | 9 | Elite Controller | 44 | 2 | 5 (Burrow, Climb) | 200 | 6 | 9 | 4/-2/-4/-1/-5 |
+| Crimson Weapon | 10 | Elite Brute | 48 | 3 | 5 | 260 | 8 | 10 | 5/-2/-4/-1/-5 |
+
+### Malice Features (3)
+
+#### Repeater (Cost 3, Echelon 1)
+
+One automatons acting this turn takes an additional main action.
+
+
+#### I Was Not Commanded to Wait  (Cost 5, Echelon 1)
+
+At the end of each turn until the end of the round, one automatons can either shift up to 2 squares or make a free strike.
+
+
+#### Rapid Logic Overdrive (Cost 7, Echelon 1)
+
+Each automatons in the encounter can end one effect on them that can be ended by a saving throw, and can move up to their speed (making use of the bonus below). Additionally, until the end of the encounter, all automatons deal an extra 5 damage on strikes and gain a +5 bonus to speed. This feature can be activated multiples times, stacking the effects.
+
+## Vessel Knight
+
+Black-armored conqueror knights of incredible power that were dispatched alone to lands not conquered by the Arken to conduct diplomacy — at the tip of a sword if need be. There were forty of these knights, ten for each of the cardinal directions. Each was a hero of unparalleled strength, their name recorded in the annals of the imperial muster, and blessed by the Emperor.
+
+While they still lived, these knights were marked by dark ritual, their very essences bound to their armor so that they could continue their duty even in death or after mortal injury. During the Doom, they all succumbed, but this did not stop them from carrying out their orders. Repeated death has stripped most of them of their sense. Now they are vaporous husks — hollow iron shells filled with dust and a sense of loathsome purpose. When the ruins rise, they rise from their graves and call forth armies, slaughtering and conquering in the name of an empire that no longer exists until they are beaten and sealed again.
+
+*Related: [[The Doom]], [[Imperial]]*
+
+---
+
+### Stat Blocks (1)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Vessel Knight | 10 | Solo | 144 | 1M | 12 (Fly, Hover, Teleport) | 650 | 3 | 10 | 3/5/2/2/3 |
+
+### Malice Features (4)
+
+#### Slip (Cost 3, Echelon 1)
+
+During this turn, the Vessel Knight can move through creatures and objects at his usual speed, but can’t end his turn inside a creature or object. Additionally, he doesn’t take damage from being force moved.
+
+
+#### Solo Action (Cost 5, Echelon 1)
+
+the Vessel Knight takes an additional main action on his turn. He can use this feature even if he is dazed.
+
+
+#### Suffocating Dark (Cost 5, Echelon 1)
+
+the Vessel Knight throws one of his spears into an unoccupied space within 10 squares, or chooses one of his spears that he has already thrown. Until that spear returns to him or he uses this feature again, the spear emanates magical darkness in a 5 aura. the Vessel Knight can see through this darkness, and any enemy is suffocating while in the darkness.
+
+
+#### The Mirror Lies (Cost 7, Echelon 1)
+
+the Vessel Knight chooses two creatures or objects within 20 squares of him. The targets immediately teleport to swap places. Any enemy teleported by this feature who has I<5 is dazed until the end of their next turn.
+
+## Arkenlich
+
+Designers of the Ur-spell and arch-priests of the Dark Sun, these ancient warrior-necromancers were embalmed and entombed even before the final death of the empire, their souls bound into specially prepared vessels so they could carry out the great work of the old emperors uninterrupted by the frailties of mortality. Their bronze sarcophagi are engraved with their titles and names, and their eyes are sealed with gold. Though the process left their minds largely intact, the long dark and centuries in contact with the anguished souls trapped in the Relict network have left most of them insane. Most of them lie dreaming in fitful nightmares until awakened by unlucky adventurers.
+
+*Related: [[Relict]], [[The Doom]], [[Imperial#Dread Lords|Dread Lords]]*
+
+---
+
+### Stat Blocks (1)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Arkenlich | 10 | Solo | 144 | 1M | 10 (Fly, Hover) | 650 | 1 | 10 | 2/3/5/5/5 |
+
+### Malice Features (4)
+
+#### Soul Sip (Cost 3, Echelon 1)
+
+The Arkenlich makes a free strike against one enemy within 20 squares. They then gain an edge on their next power roll.
+
+
+#### Solo Action (Cost 5, Echelon 1)
+
+The Arkenlich takes an additional main action on their turn. They can use this feature even if they are dazed.
+
+
+#### Spirit Shell (Cost 5, Echelon 1)
+
+The Arkenlich summons a swirling cloud of angry spirits to surround them until the start of the next round. Any creature who deals damage to the Arkenlich with a melee strike while the spirit shell is active makes a **Presence test**.
+
+
+**Presence test** (bonus +0)
+
+- Tier 1: 16 psychic damage; dazed (save ends)
+- Tier 2: Dazed (save ends)
+- Tier 3: No effect.
+
+
+#### Cloud of Deceit (Cost 7, Echelon 1)
+
+
+The Arkenlich summons a mind-altering mist, turns invisible until the start of their next turn, and moves up to half their speed. Each enemy within 20 squares of the the Arkenlich’s starting point who has I<4 is deceived. While deceived, a creature perceives all allies and enemies as the Arkenlich, and perceives the environment as an unfamiliar wasteland corrupted by necrotic blight. If other creatures attempt to communicate with a deceived creature, that creature interprets their words as ghastly taunts in the the Arkenlich’s voice.
+
+This effect lasts until an affected creature takes damage or an ally uses a main action to shake them out of it. Each time this feature is used during an encounter, the distance of the effect decreases by 5 squares (to a minimum of 5 squares) and the potency increases by 1.
+
+## Dread Lords
+
+The Legions of the Arken were always ruled in triumvirate, each legion headed by three of its mightiest lord commanders. At the fall of the Empire, these minor Arkenlords were entombed with their troops, buried alive under rubble, scoured by dread magics and left smoking on the battlefields, or burned alive in the smoking cities of the Arken. Their immortalization crystallized their hatred at their failure to protect the empire, honing it to a razor's edge. Now, in death, they lie dreaming, entangled in nightmares of ceaseless bloodlust and brutal conquest. The priests of the Black Sun work endlessly at their resurrection, for when the Dread Lords can be awakened, their wrath is terrible, and their ambition endless.
+
+*Related: [[Imperial#Arkenlich|Arkenlich]], [[Relict]], [[The Doom]]*
+
+---
+
+### Stat Blocks (7)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Dread Lords (Triumvirate) | 6 | Solo | 96 | 3 | 5 (Fly, Hover) | 450 | 2 | 7 | 4/2/4/3/3 |
+| Omen Aspect | 6 | Controller | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+| Ruin Aspect | 6 | Artillery | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+| Writhe Aspect | 6 | Controller | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+| Grave Aspect | 6 | Hexer | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+| Blight Aspect | 6 | Hexer | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+| Storm Aspect | 6 | Artillery | 0 | 1M | 5 (Fly, Hover) | 30 | 0 | 3 | -1/1/4/1/-1 |
+
+### Malice Features (4)
+
+#### Gas Belch (Cost 3, Echelon 1)
+
+the Triumvirate lets out a noxious belch. Each enemy within 2 squares of him who has M<3 is weakened (save ends).
+
+
+#### Slime Trail (Cost 5, Echelon 1)
+
+Until the end of the Triumvirate’s next turn, whenever he or any of his aspects leave their space, they secrete a viscous slime onto the ground in that area. Any enemy who enters an affected square has lightning weakness 5 and fire weakness 5 until the end of the encounter.
+
+
+#### Solo Action (Cost 5, Echelon 1)
+
+the Triumvirate takes an additional main action on his turn. He can use this feature even if he is dazed.
+
+
+#### Mind Over Matter (Cost 7, Echelon 1)
+
+the Triumvirate fills the encounter map with a powerful telekinetic field. The Director chooses a cardinal direction (north, south, east, or west). Whenever a creature in the encounter willingly moves or is force moved, they are pulled 2 squares in the chosen direction, ignoring stability. Each time this feature is used, its previous effect ends.

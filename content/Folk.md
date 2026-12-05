@@ -2,9 +2,12 @@
 title: Folk
 tags:
   - foe
+  - folk
 ---
 
 # Folk
+
+The peoples of Arden Eld as enemies: the Kin of the Six Great Cultures, driven to violence by need, greed, or conviction. People just like you, on the wrong side of the fight.
 
 The great melange of peoples that populate Arden Eld, split into the Six Great Cultures. Folk are as diverse as the land itself, and all hold dear their own stories, upbringings, and dreams. Though their drives and passions often bring them into conflict, they are, at their root, people just like you.
 
@@ -14,7 +17,7 @@ Kin usually fight for their ideals — usually to protect something they care ab
 
 ---
 
-## Stat Blocks (15)
+### Stat Blocks (15)
 
 | Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
 |---|---|---|---|---|---|---|---|---|---|
@@ -34,16 +37,16 @@ Kin usually fight for their ideals — usually to protect something they care ab
 | Bandit Chief | 3 | Leader | 20 | 1M | 5 | 120 | 2 | 5 | 2/3/2/3/2 |
 | Giant Hawk | 1 | Platoon Mount | 6 | 2 | 5 (Flying) | 30 | 0 | 3 | 2/2/-3/1/-2 |
 
-## Malice Features (3)
+### Malice Features (3)
 
-### Churner Device (Echelon 1)
+#### Churner Device (Echelon 1)
 
 
-### Seize the Moment (Cost 5, Echelon 1)
+#### Seize the Moment (Cost 5, Echelon 1)
 
 Each folk acting this turn gains an edge on abilities until the end of their turn, or has a double edge on any ability that targets an enemy affected by a condition.
 
 
-### Camaraderie (Cost 7, Echelon 1)
+#### Camaraderie (Cost 7, Echelon 1)
 
 Each non-minion folk in the encounter regains Stamina equal to 5 times their level.
