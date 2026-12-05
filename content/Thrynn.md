@@ -4,9 +4,6 @@ tags:
   - ancestry
   - kin
 ---
-
-# Thrynn
-
 The Thrynn, or Aethrynn, are everywhere in Arden Eld: an adaptable, diverse people, sensitive to Aether and close to arkentech, said to descend from the Arken who survived the Doom. They live in clans that grow into towns and city wards. Some carry glowing star-marks that brighten near strong Aether.
 
 **Ancestry traits**

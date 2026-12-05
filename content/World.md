@@ -3,11 +3,6 @@ title: Arden Eld
 tags:
   - setting
 ---
-
-# Arden Eld
-
-The world. No nations, no empires worth the name, just the Green and the ruins that keep rising through it. Most people farm, trade, and hope the ground stays where it is. The rest go looking for what the [[The Doom|Doom]] left behind.
-
 ## Regions
 
 - **[[Worlds End|World's End]]** — the Great Wood.
