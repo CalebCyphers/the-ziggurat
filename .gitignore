@@ -4,6 +4,11 @@
 .obsidian/cache
 .trash/
 
+# Obsidian device-local settings (churn, no reason to sync)
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/core-plugins.json
+
 # Quartz build cache
 .quartz-cache/
 
