@@ -33,35 +33,35 @@ The archive script of the Chroniclers. Formal and precise, written far more ofte
 
 Dialect of the hunter clans: wolf, fox, cat, raccoon, and bear. Low and blunt. 
 
-**Clans:** [[Beastfolk#Garou|Garou]], [[Beastfolk#Vulpi|Vulpi]], [[Beastfolk#Felis|Felis]], [[Beastfolk#Procia|Procia]], [[Beastfolk#Ursus|Ursus]]
+**Clans:** [[Kin - Beastfolk#Garou|Garou]], [[Kin - Beastfolk#Vulpi|Vulpi]], [[Kin - Beastfolk#Felis|Felis]], [[Kin - Beastfolk#Procia|Procia]], [[Kin - Beastfolk#Ursus|Ursus]]
 
 ## Herdsong
 *Cultural, family tongue*
 
 The shared tongue of the herd clans: cattle, deer, sheep, and horse. Slow and level.
 
-**Clans:** [[Beastfolk#Tauru|Tauru]], [[Beastfolk#Cervu|Cervu]], [[Beastfolk#Ovi|Ovi]], [[Beastfolk#Asinu|Asinu]]
+**Clans:** [[Kin - Beastfolk#Tauru|Tauru]], [[Kin - Beastfolk#Cervu|Cervu]], [[Kin - Beastfolk#Ovi|Ovi]], [[Kin - Beastfolk#Asinu|Asinu]]
 
 ## Chittertalk
 *Cultural, family tongue*
 
 The shared language of the burrowing clans: rabbit, mouse, rat, squirrel, and mole. Bright and quick.
 
-**Clans:** [[Beastfolk#Lopen|Lopen]], [[Beastfolk#Musi|Musi]], [[Beastfolk#Scitt|Scitt]], [[Beastfolk#Talpa|Talpa]]
+**Clans:** [[Kin - Beastfolk#Lopen|Lopen]], [[Kin - Beastfolk#Musi|Musi]], [[Kin - Beastfolk#Scitt|Scitt]], [[Kin - Beastfolk#Talpa|Talpa]]
 
 ## Riverrun
 *Cultural, family tongue*
 
 The shared tongue of the water clans: ferret, otter, frog, newt, and fish. Rolling, lilting. 
 
-**Clans:** [[Beastfolk#Laeto|Laeto]], [[Beastfolk#Vodya|Vodya]], [[Beastfolk#Pelagia|Pelagia]]
+**Clans:** [[Kin - Beastfolk#Laeto|Laeto]], [[Kin - Beastfolk#Vodya|Vodya]], [[Kin - Beastfolk#Pelagia|Pelagia]]
 
 ## Eldersong
 *Cultural, family tongue*
 
 The shared tongue of the wing and scale clans: parrot, songbird, lizard, and serpent.
 
-**Clans:** [[Beastfolk#Lorito|Lorito]], [[Beastfolk#Kuroki|Kuroki]]
+**Clans:** [[Kin - Beastfolk#Lorito|Lorito]], [[Kin - Beastfolk#Kuroki|Kuroki]]
 
 ## Old Arken
 *Dead*

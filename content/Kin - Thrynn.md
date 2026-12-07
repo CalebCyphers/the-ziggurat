@@ -9,6 +9,6 @@ The Thrynn, or Aethrynn, are everywhere in Arden Eld: an adaptable, diverse peop
 **Ancestry traits**
 
 - **Aether-Sensitive** — You feel the presence of Aether the way others feel the wind. Edge on tests to sense, identify, or attune to Aetheric phenomena and magic.
-- **Lowgreen** — You speak [[languages#Lowgreen|Lowgreen]], the common tongue of Arden Eld.
+- **Lowgreen** — You speak [[Languages 💬#Lowgreen|Lowgreen]], the common tongue of Arden Eld.
 
 **Notable purchased traits:** Star-Marked · Arkentech Affinity · Star-Touched Grace · Unclouded Mind · Aethersight · Aether Gift · Star-Fated · Surge of Emotion · Aether-Tempered (choose an energy).

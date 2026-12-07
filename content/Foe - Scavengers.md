@@ -17,7 +17,7 @@ Scavenger bands are as diverse as any other folk of Arden Eld, but usually turn 
 
 Not all scavenger bands employ banditry; some are large, "legitimate" enterprises sanctioned by the major guilds (frequently involving a lot of corruption). These bands are run by individuals colloquially known as **Churn Barons** — ruthless profiteers who will turn to any means to make money.
 
-*Related: [[Churner]], [[Guilder]], [[Scavenger#Blood Bound Band|Blood Bound Band]]*
+*Related: [[Culture - Churner]], [[Culture - Guilder]], [[Foe - Scavengers#Blood Bound Band|Blood Bound Band]]*
 
 ---
 
@@ -95,7 +95,7 @@ When some scavenger bands have been together a long time, they undergo an old an
 
 The bond has another benefit, however. Those bound by the blood contract grow closer to each other, and gain supernatural abilities, able to fight together like one deadly being.
 
-*Related: [[Scavenger]], [[The Doom]]*
+*Related: [[Foe - Scavengers]], [[Event - The Doom]]*
 
 ---
 
@@ -198,7 +198,7 @@ Gildhand wrights and Aurelian priests find their uses in the scavenger bands, to
 
 Those with the fortitude to achieve the Apotheosis are terrifying metalwrights. They no longer pursue wealth, but have become wealth itself. The process draws down their life aether so fast that most of them die within a few years, living out their shortened lifespans in massive, unbelievable opulence.
 
-*Related: [[Scavenger]]*
+*Related: [[Foe - Scavengers]]*
 
 ---
 

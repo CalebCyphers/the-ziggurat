@@ -15,7 +15,7 @@ In its dying days, the Arken Empire became obsessed with escaping its own destru
 
 There are some Relict, remnants of the Black Sun cult, that have retained more sense of themselves and work at dark purpose to resurrect the old empire and bring back the Arkenlords. These masters of the dead are barely sane from their long stint with undeath, and think only of returning the surface world to its former glory.
 
-*Related: [[The Doom]], [[languages#Old-Arken|Old Arken]], [[Imperial#Arkenlich|Arkenlich]], [[Imperial#Dread Lords|Dread Lords]]*
+*Related: [[Event - The Doom]], [[Languages 💬#Old-Arken|Old Arken]], [[Foe - Imperials#Arkenlich|Arkenlich]], [[Foe - Imperials#Dread Lords|Dread Lords]]*
 
 ---
 

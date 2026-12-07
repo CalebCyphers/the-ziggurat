@@ -15,7 +15,7 @@ The origin of Demons is a mystery, but most scholars agree they appear to be clo
 
 The deeper you go in the ruins, the more demons you come across, and the more reality seems to fall apart. Some of the more infamous and unconquered ruins in Arden Eld descend miles and miles, deep into the earth, where they eventually dissolve into lightless Abyss, full of squirming Natal demons that crawl over each other like maggots, and stalked by enormous, misshapen horrors.
 
-*Related: [[The Doom]], [[Demon#Court of the Covenant|Court of the Covenant]]*
+*Related: [[Event - The Doom]], [[Foe - Demons#Court of the Covenant|Court of the Covenant]]*
 
 ---
 
@@ -110,7 +110,7 @@ Immensely powerful demons that take the warped imitation of earthly royalty, **M
 
 They are immensely powerful aetherwrights and supposedly capable of granting wishes. Those that take bargains from Majesty Demons enjoy a few years of prosperity before they inevitably hear the call of the ruins. As they trek slack-jawed towards their doom, they find their soul and body warping until they are dragged into subservience in the **Court of the Covenant**.
 
-*Related: [[Demon]]*
+*Related: [[Foe - Demons]]*
 
 ---
 

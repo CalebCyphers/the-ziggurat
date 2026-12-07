@@ -15,7 +15,7 @@ The great cities of Arden Eld are growing, stretching at their limits. Some have
 
 Imperials make heavy use of salvaged and repurposed arkentech, which drives the engine-cores of their massive war machines and automatons. The black-powder weapons they employ are low quality but effective in mass.
 
-*Related: [[Guilder]], [[Imperial#Crimson Weapon|Crimson Weapon]]*
+*Related: [[Culture - Guilder]], [[Foe - Imperials#Crimson Weapon|Crimson Weapon]]*
 
 ---
 
@@ -98,7 +98,7 @@ The pinnacle of imperial engineering, Weapons are achievements of reverse-engine
 
 Crimson Weapons are heavily armored and piloted automata, often bipedal, built specifically by Imperials to fight individuals of exceptional skill, ability, divine providence, or talent that could otherwise cause the legions problems — in other words, "heroes."
 
-*Related: [[Imperial]]*
+*Related: [[Foe - Imperials]]*
 
 ---
 
@@ -134,7 +134,7 @@ Black-armored conqueror knights of incredible power that were dispatched alone t
 
 While they still lived, these knights were marked by dark ritual, their very essences bound to their armor so that they could continue their duty even in death or after mortal injury. During the Doom, they all succumbed, but this did not stop them from carrying out their orders. Repeated death has stripped most of them of their sense. Now they are vaporous husks — hollow iron shells filled with dust and a sense of loathsome purpose. When the ruins rise, they rise from their graves and call forth armies, slaughtering and conquering in the name of an empire that no longer exists until they are beaten and sealed again.
 
-*Related: [[The Doom]], [[Imperial]]*
+*Related: [[Event - The Doom]], [[Foe - Imperials]]*
 
 ---
 
@@ -169,7 +169,7 @@ the Vessel Knight chooses two creatures or objects within 20 squares of him. The
 
 Designers of the Ur-spell and arch-priests of the Dark Sun, these ancient warrior-necromancers were embalmed and entombed even before the final death of the empire, their souls bound into specially prepared vessels so they could carry out the great work of the old emperors uninterrupted by the frailties of mortality. Their bronze sarcophagi are engraved with their titles and names, and their eyes are sealed with gold. Though the process left their minds largely intact, the long dark and centuries in contact with the anguished souls trapped in the Relict network have left most of them insane. Most of them lie dreaming in fitful nightmares until awakened by unlucky adventurers.
 
-*Related: [[Relict]], [[The Doom]], [[Imperial#Dread Lords|Dread Lords]]*
+*Related: [[Foe - Relict]], [[Event - The Doom]], [[Foe - Imperials#Dread Lords|Dread Lords]]*
 
 ---
 
@@ -214,7 +214,7 @@ This effect lasts until an affected creature takes damage or an ally uses a main
 
 The Legions of the Arken were always ruled in triumvirate, each legion headed by three of its mightiest lord commanders. At the fall of the Empire, these minor Arkenlords were entombed with their troops, buried alive under rubble, scoured by dread magics and left smoking on the battlefields, or burned alive in the smoking cities of the Arken. Their immortalization crystallized their hatred at their failure to protect the empire, honing it to a razor's edge. Now, in death, they lie dreaming, entangled in nightmares of ceaseless bloodlust and brutal conquest. The priests of the Black Sun work endlessly at their resurrection, for when the Dread Lords can be awakened, their wrath is terrible, and their ambition endless.
 
-*Related: [[Imperial#Arkenlich|Arkenlich]], [[Relict]], [[The Doom]]*
+*Related: [[Foe - Imperials#Arkenlich|Arkenlich]], [[Foe - Relict]], [[Event - The Doom]]*
 
 ---
 

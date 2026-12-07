@@ -9,6 +9,6 @@ Troggs, or Ogres, are horned demi-giants: few in number, enormous in size. Legen
 **Ancestry traits**
 
 - **Unmovable** — Your immense bulk makes you difficult to move against your will.
-- **Lowgreen** — You speak [[languages#Lowgreen|Lowgreen]], the common tongue of Arden Eld.
+- **Lowgreen** — You speak [[Languages 💬#Lowgreen|Lowgreen]], the common tongue of Arden Eld.
 
 **Notable purchased traits:** Furnace-Touched · Elden Smith · Echo of Ages · Demi-Giant · Titan's Thew · Avalanche · Molten-Blooded · Unstoppable · Grand Horns · Ember Eyes.
