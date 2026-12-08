@@ -231,3 +231,54 @@ The Midan causes three golden statues within 10 squares of them to each shatter 
 - Tier 1: 12 damage; vertical push 3; bleeding (save ends)
 - Tier 2: 10 damage; vertical push 3
 - Tier 3: 6 damage
+
+## Twinblades
+
+Good things come in pairs, or so they say. Splitting the loot can be a tenuous and tedious process, and often involves a lot of backstabbing. Some exceptionally well-resourced mercenaries have found it useful, even preferable, to use blood magic to solve this common problem. By entangling their soul aether in a powerful ritual, they become unable to die as long as the other one lives. That way there's no way for them to cut and run, or for anyone else to pull a fast one without taking their soul-bound partner down at nearly the same time.
+
+People twinned this way tend to grow very close to each other, and even come to resemble each other in mannerism and sometimes physical appearance, a side effect of the wrightcraft used to bond them. Twinblades are often found guarding the leaders of scavenger bands, acting as enforcers, and collecting the lion's share of the loot. There are few enterprising barons who wouldn't pass on a pair of nigh-immortal bodyguards.
+
+*Related: [[Foe - Scavengers]], [[Foe - Scavengers#Blood Bound Band|Blood Bound Band]]*
+
+---
+
+### Stat Blocks (2)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| The Twinblades | 11 | Solo | 156 | 1L | 7 (Fly, Hover) | 700 | 2 | 11 | 5/4/5/5/4 |
+| Twinblade Enforcer | 11 | Leader | 52 | 1L | 7 (Fly, Hover) | 280 | 2 | 11 | 5/4/5/5/4 |
+
+### Malice Features (4)
+
+#### Doubting Mind (Cost 2, Echelon 1)
+
+The pair attempts to instill doubt into a creature within line of effect through logic and reason. The creature and the pair make an opposed **Reason test**. If the pair wins, they choose to either deal 11 extra damage to one target on their next strike or to gain an additional triggered action during the current round. The pair can’t use this feature against the same creature during the same encounter.
+
+
+#### Shattered Realities (Cost 5, Echelon 1)
+
+Until the end of the round, the pair chooses one of the following environments they have previously visited and overlays that environment on top of the encounter map, temporarily merging multiple realities.
+
+**Incredibly High Above the Ground**: The winds whip and bluster. Any creature who can’t fly takes a −3 penalty to stability, and forced movement effects gain a +3 bonus to their distance against such creatures. 
+
+**Swamp**: The ground is difficult terrain for enemies. Any creature who starts and ends their turn in the same space is restrained (save ends).
+
+**Volcanic Canyon**: The air is stiflingly hot. Each enemy takes 5 fire damage for each square they enter.
+
+
+#### Solo Action (Cost 5, Echelon 1)
+
+The pair takes an additional main action on their turn. They can use this feature even if they are dazed.
+
+
+#### Blade Storm (Cost 10, Echelon 1)
+
+**Agility, Intuition, Might, Presence, Reason test** (bonus +0)
+
+- Tier 1: 26 damage; bleeding and slowed (save ends)
+- Tier 2: 22 damage; bleeding (save ends)
+- Tier 3: 16 damage
+
+The pair then raises their Paired Blades above their head as four giant blades emerge from the ground to fill the area. Each target is pushed into an unoccupied space adjacent to the area after the power roll is resolved. Each blade blocks line of effect and can be dismissed by the pair at will (no action required).
+

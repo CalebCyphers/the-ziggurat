@@ -250,3 +250,58 @@ the Triumvirate takes an additional main action on his turn. He can use this fea
 #### Mind Over Matter (Cost 7, Echelon 1)
 
 the Triumvirate fills the encounter map with a powerful telekinetic field. The Director chooses a cardinal direction (north, south, east, or west). Whenever a creature in the encounter willingly moves or is force moved, they are pulled 2 squares in the chosen direction, ignoring stability. Each time this feature is used, its previous effect ends.
+
+## Automata
+
+War machines used to kill in the wars of the old Imperium, powered by soul amalgams. Ruthless and cold killing machines that trampled the lands of kin in times past.
+
+The Imperium built them by the legion, and no two were alike. Some were slender blade-drones meant to harry and pin; others were grinding brutes built to break a shieldwall and drag the survivors away. All of them ran on the same fuel: soul amalgams, the harvested and fused remnants of the dead, bound into metal so the machine could think, aim, and hate. When the Imperium fell, its war machines did not. They simply ran out of orders, and kept doing what they were built to do.
+
+*Related: [[Foe - Imperials]], [[Foe - Imperials#Crimson Weapon|Crimson Weapon]]*
+
+---
+
+### Stat Blocks (13)
+
+| Name | Lvl | Role | EV | Size | Speed | Sta | Stab | Free | M/A/R/I/P |
+|---|---|---|---|---|---|---|---|---|---|
+| Blade Automaton | 1 | Minion Defender | 3 | 1M | 5 | 7 | 2 | 1 | 1/0/0/2/0 |
+| Grinder Automaton | 1 | Minion Brute | 3 | 1M | 5 | 7 | 2 | 2 | 2/0/0/0/0 |
+| Skirmisher Automaton | 1 | Minion Harrier | 3 | 1M | 7 | 6 | 1 | 1 | 2/1/0/0/0 |
+| Spotter Automaton | 1 | Minion Support | 3 | 1M | 5 | 6 | 1 | 1 | 1/2/0/0/0 |
+| Bolter Automaton | 1 | Platoon Artillery | 6 | 1M | 5 | 26 | 1 | 4 | 0/2/0/1/0 |
+| Mortar Automaton | 2 | Platoon Hexer | 8 | 1M | 5 | 39 | 3 | 4 | 1/0/0/2/0 |
+| Harpoon Automaton | 1 | Platoon Support | 6 | 1M | 5 | 36 | 2 | 3 | 0/2/0/1/0 |
+| Bulwark Automaton | 3 | Platoon Defender | 10 | 1M | 5 | 72 | 4 | 5 | 2/0/0/0/1 |
+| Resonance Automaton | 3 | Platoon Controller | 10 | 1M | 5 (Burrow) | 52 | 2 | 5 | 1/0/2/2/0 |
+| Snare Automaton | 1 | Platoon Harrier | 6 | 1M | 7 | 36 | 2 | 3 | 0/2/0/1/0 |
+| Siege Automaton | 2 | Platoon Brute | 8 | 1M | 5 | 59 | 3 | 5 | 2/0/0/1/0 |
+| Automata Marshal | 3 | Leader | 20 | 1M | 5 | 132 | 4 | 5 | 3/0/2/1/0 |
+| Soul Amalgam Colossus | 1 | Elite Mount | 12 | 3 | 8 (Climb) | 60 | 2 | 4 | 2/0/-2/0/-2 |
+
+### Malice Features (3)
+
+#### Breaching Charge (Cost 3, Echelon 1, Repeatable)
+
+A automaton can destroy one adjacent object or square of wall for each 3 Malice spent. Each enemy adjacent to the destroyed object or square takes the object’s Stamina in damage (3 for wood, 6 for stone, or 9 for metal).
+
+
+#### Servo Barrage (Cost 5, Echelon 1)
+
+Each automaton acting this turn can automatically climb at full speed while moving. At any point during this movement, they can make a free strike.
+
+
+#### Snaring Line (Cost 7, Echelon 1)
+
+Each target makes an **Agility test**.
+
+**Agility test** (bonus +0)
+
+- Tier 1: 8 damage; restrained (EoT)
+- Tier 2: 6 damage; slowed (EoT)
+- Tier 3: No effect
+
+The snaring line remains until the end of the encounter. Any enemy who moves into the area for the first time in a round or starts their turn there must make the test.
+
+**Special:** This ability can’t be used by a minion.
+
