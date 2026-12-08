@@ -14,7 +14,7 @@ tags:
 
 - **[[Kin - Thrynn]]** and **[[Kin - Trogg]]** — the elder Kin, close to Aether and to the old powers.
 - **The Beastfolk** — [[Kin - Beastfolk|the eighteen animal-kin clans]]. See the `beastfolk` tag.
-- **Cultures** — [[Region - Yeokin]], [[Culture - Islander]], [[Culture - Leggio]], [[Culture - Churner]], [[Culture - Chronicler]], [[Culture - Guilder]].
+- **Cultures** — [[The Six Great Cultures|the six great cultures]]. See the `culture` tag.
 - **[[Languages 💬|Languages]]** — the tongues they speak.
 
 ## The dark

@@ -15,7 +15,7 @@ The great cities of Arden Eld are growing, stretching at their limits. Some have
 
 Imperials make heavy use of salvaged and repurposed arkentech, which drives the engine-cores of their massive war machines and automatons. The black-powder weapons they employ are low quality but effective in mass.
 
-*Related: [[Culture - Guilder]], [[Foe - Imperials#Crimson Weapon|Crimson Weapon]]*
+*Related: [[The Six Great Cultures#Guilder|Guilder]], [[Foe - Imperials#Crimson Weapon|Crimson Weapon]]*
 
 ---
 

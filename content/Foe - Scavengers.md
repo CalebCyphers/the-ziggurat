@@ -17,7 +17,7 @@ Scavenger bands are as diverse as any other folk of Arden Eld, but usually turn 
 
 Not all scavenger bands employ banditry; some are large, "legitimate" enterprises sanctioned by the major guilds (frequently involving a lot of corruption). These bands are run by individuals colloquially known as **Churn Barons** — ruthless profiteers who will turn to any means to make money.
 
-*Related: [[Culture - Churner]], [[Culture - Guilder]], [[Foe - Scavengers#Blood Bound Band|Blood Bound Band]]*
+*Related: [[The Six Great Cultures#Churner|Churner]], [[The Six Great Cultures#Guilder|Guilder]], [[Foe - Scavengers#Blood Bound Band|Blood Bound Band]]*
 
 ---
 

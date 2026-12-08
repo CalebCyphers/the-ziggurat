@@ -13,7 +13,7 @@ The great melange of peoples that populate Arden Eld, split into the Six Great C
 
 Kin usually fight for their ideals — usually to protect something they care about, even if that something is as simple as their own survival. Folk value their own lives and will usually surrender or flee if there's no chance of winning a fight. Martial-minded cultures like Islanders, Leggio, or Guilders might put up more of a fight.
 
-*Related: [[Culture - Islander]], [[Culture - Leggio]], [[Culture - Guilder]]*
+*Related: [[The Six Great Cultures#Islander|Islander]], [[The Six Great Cultures#Leggio|Leggio]], [[The Six Great Cultures#Guilder|Guilder]]*
 
 ---
 
